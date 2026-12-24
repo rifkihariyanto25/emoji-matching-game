@@ -118,7 +118,7 @@ This project was developed as part of an internship (Kerja Praktik) at Kominfo S
 
 ## 📄 License
 
-This project was created for educational purposes at KB/TK Al Fath, Pedurungan, Semarang City.
+Copyright (c) 2025 RAFFZ Project. All rights reserved. See [LICENSE](LICENSE). Contact: [Rifki Aditya Hariyanto](https://github.com/rifkihariyanto25).
 
 ## 🙏 Acknowledgments
 
