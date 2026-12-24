@@ -1,140 +1,139 @@
-# 🎮 Game Mencocokkan Emoji - Pasangkan Gambar
+# 🎮 Emoji Matching Game - Match the Pictures
 
-Game edukatif interaktif untuk anak-anak KB/TK Al Fath Pedurungan Kota Semarang
+An interactive educational game for children at KB/TK Al Fath (playgroup and kindergarten), Pedurungan, Semarang City
 
-## 📝 Deskripsi
+## 📝 Description
 
-Game Mencocokkan Emoji adalah permainan edukatif yang dirancang khusus untuk anak-anak usia KB dan TK. Game ini melatih daya ingat, konsentrasi, dan kemampuan mencocokkan gambar dengan cara yang menyenangkan dan interaktif.
+The Emoji Matching Game is an educational game designed for playgroup and kindergarten children. It trains memory, concentration, and picture-matching skills in a fun and interactive way.
 
-### ✨ Fitur Utama
+### ✨ Main Features
 
-- 🏆 **Sistem Pencapaian**
+- 🏆 **Achievement System**
 
-  - Tracking waktu bermain
-  - Penghitung percobaan
-  - Skor berdasarkan kecepatan dan akurasi
-  - Trophy dan badge untuk motivasi
+  - Play time tracking
+  - Attempt counter
+  - Score based on speed and accuracy
+  - Trophies and badges for motivation
 
-- 🎨 **Tampilan Menarik**
+- 🎨 **Attractive Interface**
 
-  - Desain colorful dan child-friendly
-  - Animasi smooth dan interaktif
-  - Emoji yang lucu dan mudah dikenali
-  - Efek visual yang menarik (konfeti, animasi kartu)
+  - Colorful, child-friendly design
+  - Smooth and interactive animations
+  - Cute and easily recognizable emoji
+  - Engaging visual effects (confetti, card animations)
 
-- 👤 **Personalisasi**
+- 👤 **Personalization**
 
-  - Input nama pemain
-  - Tracking progress individual
-  - Motivasi dengan nama pemain
+  - Player name input
+  - Individual progress tracking
+  - Encouragement that uses the player's name
 
 - 📱 **Responsive Design**
-  - Bisa dimainkan di komputer, tablet, dan smartphone
-  - Ukuran kartu menyesuaikan layar
-  - Tampilan optimal di berbagai perangkat
+  - Playable on computers, tablets, and smartphones
+  - Card size adapts to the screen
+  - Optimal display across devices
 
-## 🎯 Manfaat Edukatif
+## 🎯 Educational Benefits
 
-Game ini dirancang untuk membantu anak-anak mengembangkan:
+This game is designed to help children develop:
 
-1. **Daya Ingat (Memory)** - Mengingat posisi kartu yang sudah dibuka
-2. **Konsentrasi** - Fokus dalam mencocokkan kartu
-3. **Kemampuan Visual** - Mengenali dan mencocokkan gambar
-4. **Kemampuan Kognitif** - Strategi dalam membuka kartu
-5. **Kepercayaan Diri** - Sistem reward yang memotivasi
+1. **Memory** - Remembering the positions of cards that have been opened
+2. **Concentration** - Focusing on matching the cards
+3. **Visual Skills** - Recognizing and matching pictures
+4. **Cognitive Skills** - Applying strategy when opening cards
+5. **Confidence** - A motivating reward system
 
-## 🚀 Cara Menggunakan
+## 🚀 How to Use
 
-### Instalasi
+### Installation
 
-1. Clone atau download repository ini:
+1. Clone or download this repository:
 
 ```bash
 git clone https://github.com/rifkihariyanto25/mencocokan-gambar.git
 ```
 
-2. Buka file `index.html` di browser (Chrome, Firefox, Edge, dll)
+2. Open `index.html` in a browser (Chrome, Firefox, Edge, etc.)
 
-Atau bisa langsung membuka file `index.html` tanpa perlu instalasi tambahan!
+No additional installation is needed!
 
-### Cara Bermain
+### How to Play
 
-1. **Masukkan Nama** - Ketik nama pemain di layar awal
-2. **Pilih Level** - Pilih tingkat kesulitan (Level 1-5)
-3. **Cocokkan Kartu** - Klik 2 kartu untuk mencocokkan emoji yang sama
-4. **Selesaikan Permainan** - Cocokkan semua pasangan kartu untuk menang!
+1. **Enter a Name** - Type the player's name on the start screen
+2. **Choose a Level** - Select the difficulty (Level 1-5)
+3. **Match the Cards** - Click 2 cards to match the same emoji
+4. **Finish the Game** - Match all the card pairs to win!
 
-### Tips Bermain
+### Playing Tips
 
-- 🧠 Ingat-ingat posisi kartu yang sudah dibuka
-- 👀 Perhatikan dengan teliti sebelum membuka kartu
-- ⏰ Coba selesaikan secepat mungkin untuk skor terbaik
-- 🔄 Ulangi level untuk meningkatkan skor
+- 🧠 Remember the positions of the cards you have opened
+- 👀 Look carefully before opening a card
+- ⏰ Try to finish as quickly as possible for the best score
+- 🔄 Replay levels to improve your score
 
-## 🛠️ Teknologi yang Digunakan
+## 🛠️ Technologies Used
 
-- **HTML5** - Struktur web
-- **CSS3** - Styling dan animasi
-- **JavaScript (Vanilla)** - Logic game
-- **Tailwind CSS** - Framework CSS untuk styling responsif
+- **HTML5** - Web structure
+- **CSS3** - Styling and animations
+- **JavaScript (Vanilla)** - Game logic
+- **Tailwind CSS** - CSS framework for responsive styling
 - **Google Fonts (Nunito)** - Typography
 
-## 📂 Struktur File
+## 📂 File Structure
 
 ```
 mencocokan-gambar/
 │
-├── index.html          # File utama aplikasi
-└── README.md          # Dokumentasi project
+├── index.html          # Main application file
+└── README.md          # Project documentation
 ```
 
-## 🎓 Tentang Project
+## 🎓 About the Project
 
-Project ini dikembangkan sebagai bagian dari program Kerja Praktik di Kominfo Semarang untuk KB/TK Al Fath Pedurungan Kota Semarang. Tujuannya adalah menyediakan media pembelajaran yang interaktif dan menyenangkan untuk anak-anak usia dini.
+This project was developed as part of an internship (Kerja Praktik) at Kominfo Semarang (the city's communication and informatics office) for KB/TK Al Fath, Pedurungan, Semarang City. Its goal is to provide interactive and enjoyable learning media for young children.
 
 ## 👨‍💻 Developer
 
 **Rifki Hariyanto**
 
 - GitHub: [@rifkihariyanto25](https://github.com/rifkihariyanto25)
-- Kerja Praktik - Kominfo Semarang
+- Internship (Kerja Praktik) - Kominfo Semarang
 - Semester 7
 
-## 🏫 Untuk Pengajar/Orang Tua
+## 🏫 For Teachers/Parents
 
-### Panduan Penggunaan untuk Guru
+### Usage Guide for Teachers
 
-1. **Perkenalan** - Jelaskan aturan permainan dengan bahasa sederhana
-2. **Demonstrasi** - Tunjukkan cara bermain terlebih dahulu
-3. **Pendampingan** - Dampingi anak-anak saat bermain pertama kali
-4. **Apresiasi** - Berikan pujian untuk setiap pencapaian
+1. **Introduction** - Explain the rules in simple language
+2. **Demonstration** - Show how to play first
+3. **Guidance** - Accompany the children the first time they play
+4. **Appreciation** - Praise every achievement
 
-### Saran Penggunaan
+### Usage Suggestions
 
-- ⏰ Durasi bermain: 10-15 menit per sesi
-- 👥 Bisa dimainkan individu atau berpasangan
-- 📊 Mulai dari level mudah, tingkatkan bertahap
-- 🎉 Rayakan setiap keberhasilan untuk memotivasi
+- ⏰ Play time: 10-15 minutes per session
+- 👥 Can be played individually or in pairs
+- 📊 Start with an easy level and increase gradually
+- 🎉 Celebrate every success to motivate the children
 
-## 📄 Lisensi
+## 📄 License
 
-Project ini dibuat untuk keperluan edukatif di KB/TK Al Fath Pedurungan Kota Semarang.
+This project was created for educational purposes at KB/TK Al Fath, Pedurungan, Semarang City.
 
-## 🙏 Ucapan Terima Kasih
+## 🙏 Acknowledgments
 
-- KB/TK Al Fath Pedurungan Kota Semarang
+- KB/TK Al Fath, Pedurungan, Semarang City
 - Kominfo Semarang
-- Semua pihak yang telah mendukung project ini
+- Everyone who has supported this project
 
-## 📞 Kontak
+## 📞 Contact
 
-Untuk pertanyaan atau saran, silakan hubungi melalui:
+For questions or suggestions, please use:
 
 - GitHub Issues: [Create New Issue](https://github.com/rifkihariyanto25/mencocokan-gambar/issues)
-- Email: (tambahkan email jika diperlukan)
 
 ---
 
-**Selamat Bermain! 🎉**
+**Have Fun Playing! 🎉**
 
-_"Belajar sambil bermain, bermain sambil belajar"_
+_"Learn while playing, play while learning"_
