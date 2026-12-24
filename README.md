@@ -50,7 +50,7 @@ This game is designed to help children develop:
 1. Clone or download this repository:
 
 ```bash
-git clone https://github.com/rifkihariyanto25/mencocokan-gambar.git
+git clone https://github.com/rifkihariyanto25/emoji-matching-game.git
 ```
 
 2. Open `index.html` in a browser (Chrome, Firefox, Edge, etc.)
@@ -82,7 +82,7 @@ No additional installation is needed!
 ## 📂 File Structure
 
 ```
-mencocokan-gambar/
+emoji-matching-game/
 │
 ├── index.html          # Main application file
 └── README.md          # Project documentation
@@ -130,7 +130,7 @@ This project was created for educational purposes at KB/TK Al Fath, Pedurungan, 
 
 For questions or suggestions, please use:
 
-- GitHub Issues: [Create New Issue](https://github.com/rifkihariyanto25/mencocokan-gambar/issues)
+- GitHub Issues: [Create New Issue](https://github.com/rifkihariyanto25/emoji-matching-game/issues)
 
 ---
 
